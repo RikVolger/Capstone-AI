@@ -1,4 +1,5 @@
 # Capstone project
+A new clone of https://github.com/StijnCuppers/CapstoneAI, with the pycache folder removed.
 This repository is a submission to the TI3150TU Capstone AI project of the TU Delft for the project: Enhanced Bubble Characterization from Optical Fiber Probe Data. The aim of this project is to utilize AI framworks for the analysis of bubble flow in bubble column reactors, utilizing a fiber probe. Mainly our models are used to handle the given bubble data to seperate the bubbles and, if the .evtlog file is given, add the corresponding labels. After the preprocessing, 3 trained models will give the predictions of the speeds of the bubbles. The predictions of the 3 models will be averaged and the average speed of the 3 will be the final prediction.  
 
 
